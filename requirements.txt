@@ -1,0 +1,13 @@
+torch
+torchvision
+torchaudio
+opencv-python
+numpy
+pillow
+matplotlib
+tqdm
+scikit-learn
+onnx
+onnxruntime
+streamlit
+pyyaml

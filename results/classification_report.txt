@@ -1,0 +1,14 @@
+                                   precision    recall  f1-score   support
+
+               1_polyethylene_PET       0.47      0.64      0.54        11
+2_high_density_polyethylene_PE-HD       0.86      0.75      0.80         8
+          3_polyvinylchloride_PVC       0.50      0.50      0.50         2
+ 4_low_density_polyethylene_PE-LD       0.55      0.67      0.60         9
+               5_polypropylene_PP       0.54      0.72      0.62        18
+                 6_polystyrene_PS       0.00      0.00      0.00         5
+                   7_other_resins       0.67      0.33      0.44         6
+                     8_no_plastic       1.00      0.70      0.82        10
+
+                         accuracy                           0.61        69
+                        macro avg       0.57      0.54      0.54        69
+                     weighted avg       0.60      0.61      0.59        69
